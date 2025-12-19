@@ -1,31 +1,72 @@
-<<<<<<< HEAD
-# Research RagChat: AI-Powered Research Paper Chatbot
+# Research RagChat
+### AI-Powered Research Paper Chatbot (RAG-based)
 
-## Problem Statement:
-In the rapidly evolving landscape of academic research, students and researchers often face challenges in efficiently navigating and comprehending extensive research papers. Research RagChat addresses this issue by providing an AI-driven platform that simplifies the process of extracting insights and engaging with research content.
+## Problem Statement
+In the rapidly evolving landscape of academic research, students and researchers often struggle to efficiently navigate and understand lengthy research papers. **Research RagChat** addresses this challenge by providing an AI-driven chatbot that enables users to extract insights, summaries, and answers directly from research documents.
 
-## Context:
-Utilizing advanced machine learning, natural language processing, and generative AI, Research RagChat automates the interaction with research papers, enabling users to ask questions and receive tailored responses. This tool enhances understanding, promotes deeper engagement with academic literature, and streamlines the research process.
+---
 
-## Objectives:
-Research RagChat has two primary objectives:
-Research Understanding and Insight Extraction: The platform offers clear and concise answers, summaries, and explanations based on user inquiries related to uploaded research papers.
-Interactive Research Assistance: Users can engage with the chatbot to clarify concepts, explore methodologies, and gain insights into specific sections of research papers.
-How It Works:
-Document Upload and Processing: Users upload research papers in PDF format, which the application processes to extract textual content.
-Text Embedding and Semantic Search: The extracted text is transformed into numerical embeddings, allowing for efficient semantic search and retrieval of relevant information.
-Question Answering: User queries are processed and matched against the indexed content, with the OpenAI Large Language Model (LLM) generating comprehensive responses based on the most relevant information.
+## Overview
+Research RagChat leverages **Retrieval-Augmented Generation (RAG)** along with modern **Natural Language Processing (NLP)** and **Generative AI** techniques to allow users to interact with research papers in a conversational manner. Users can upload research papers and ask questions to receive accurate, context-aware responses.
 
-## Architecture:
+---
 
-![image](https://github.com/user-attachments/assets/15e5661b-4648-40e9-b1fb-a7c9e2d14cf8)
+## Objectives
+- **Research Understanding:** Provide clear explanations, summaries, and answers based on uploaded research papers.
+- **Insight Extraction:** Help users explore methodologies, results, and key findings.
+- **Interactive Assistance:** Enable conversational exploration of complex academic content.
 
-Step 1: Data Collection: Upon document upload, Research RagChat extracts data from the research paper and divides it into manageable chunks for processing.
-Step 2: Embeddings Generation: The textual data is converted into numerical embeddings, capturing semantic relationships to facilitate efficient information retrieval.
-Step 3: Query Execution: After processing, Research RagChat utilizes the OpenAI LLM to generate responses, incorporating both the context of the research paper and the user's query.
+---
 
-## Product Report:
-Research RagChat represents a significant advancement in leveraging AI to enhance the research experience for students and academics. By providing immediate access to insights and facilitating deeper engagement with research content, it empowers users to excel in their academic endeavors and fosters a more interactive learning environment.
-=======
-# Research-RAG-chatbot
->>>>>>> 21d60d5b038ba710beb3beba4e2ef5333cfb391a
+## How It Works
+1. **Document Upload & Processing**  
+   Users upload research papers in PDF format. The system extracts and preprocesses the textual content.
+
+2. **Text Embedding & Semantic Search**  
+   Extracted text is converted into vector embeddings to enable semantic similarity search.
+
+3. **Question Answering**  
+   User queries are matched with relevant document chunks, and responses are generated using a Large Language Model (LLM).
+
+---
+
+## Architecture
+> *RAG Pipeline:*  
+Document Loader → Text Chunking → Embedding Generation → Vector Database → LLM Response Generation
+
+*(Architecture diagram can be added here in future)*
+
+---
+
+## Tech Stack
+- **Python**
+- **LangChain**
+- **OpenAI / LLM**
+- **Vector Database (FAISS / similar)**
+- **PDF Processing Libraries**
+
+---
+
+## Features
+- Upload and process research papers (PDF)
+- Semantic search using vector embeddings
+- Context-aware AI responses
+- Interactive chatbot interface
+
+---
+
+## Future Enhancements
+- Streamlit-based user interface
+- Support for multiple document formats
+- Improved response accuracy and citations
+- Multi-document querying
+
+---
+
+## Conclusion
+Research RagChat enhances the research experience by transforming static academic papers into interactive, AI-powered conversations. It empowers students and researchers to gain insights faster and engage more deeply with academic literature.
+
+---
+
+## Author
+**Sathwwik**
